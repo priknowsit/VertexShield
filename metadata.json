@@ -1,0 +1,6 @@
+{
+  "name": "VertexShield",
+  "description": "Agentic Security Assessment & Threat Intelligence Platform built on Google Cloud Vertex AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
